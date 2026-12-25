@@ -1,0 +1,20 @@
+{
+  "Round Edges": {
+    "version": "1.2.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.2.0.rbz",
+    "sha256": "852abb0144e7c6f405530a6f66020b799b403200393d1861ba1368c7e413fef4",
+    "notes": "Smoother pillows with Puff, Bend works on puffed shapes, and updates now install themselves."
+  },
+  "Gap Finder": {
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.1.0.rbz",
+    "sha256": "656546ede8f0056f4a8829be8e680ee68425c641589231513af9bf8078dd8f46",
+    "notes": "Smoother pillows with Puff, Bend works on puffed shapes, and updates now install themselves."
+  },
+  "Bend": {
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.1.0.rbz",
+    "sha256": "4cc00dcad90bef7da80beb6a4ac253902d1d3a22d55a62ef4044eca5e8449b44",
+    "notes": "Smoother pillows with Puff, Bend works on puffed shapes, and updates now install themselves."
+  }
+}
