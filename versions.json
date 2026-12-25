@@ -16,5 +16,11 @@
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.1.0.rbz",
     "sha256": "4cc00dcad90bef7da80beb6a4ac253902d1d3a22d55a62ef4044eca5e8449b44",
     "notes": "Smoother pillows with Puff, Bend works on puffed shapes, and updates now install themselves."
+  },
+  "Prostrive Plinth Generator": {
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ProstrivePlinthGenerator-1.1.0.rbz",
+    "sha256": "72c6bab65cc81114a928db23bc4b316f4b0fc320666453bfac46139a4a36e777",
+    "notes": "Corners are now cut the right way, and updates install themselves."
   }
 }
