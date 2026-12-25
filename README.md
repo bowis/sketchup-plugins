@@ -1,6 +1,6 @@
 # SketchUp plugins
 
-- [Round Edges](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.2.0.rbz)
+- [Round Edges](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.2.1.rbz)
 - [Gap Finder](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.1.0.rbz)
 - [Bend](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.1.0.rbz)
 
