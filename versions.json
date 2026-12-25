@@ -22,5 +22,11 @@
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ProstrivePlinthGenerator-1.1.0.rbz",
     "sha256": "72c6bab65cc81114a928db23bc4b316f4b0fc320666453bfac46139a4a36e777",
     "notes": "Corners are now cut the right way, and updates install themselves."
+  },
+  "Stretch": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.0.0.rbz",
+    "sha256": "107fbf5e22a5c9d10f9e78c37f4ceac77ba4a5314e3ca8b2dec8cfb3e56f1ce8",
+    "notes": "New: change the size of a desk or window without changing the thickness of its parts."
   }
 }
