@@ -1,0 +1,9 @@
+# SketchUp plugins
+
+- [Round Edges](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.2.0.rbz)
+- [Gap Finder](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.1.0.rbz)
+- [Bend](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.1.0.rbz)
+
+Download the files, then in SketchUp open **Extensions > Extension Manager > Install Extension** and pick each one.
+If a plugin doesn't load, click the gear in Extension Manager, choose **Approve Unidentified Extensions** and restart SketchUp.
+After that, the plugins tell you when there's an update.
