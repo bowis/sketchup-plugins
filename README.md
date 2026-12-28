@@ -5,6 +5,8 @@
 - [Bend](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.1.0.rbz)
 - [Prostrive Plinth Generator](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ProstrivePlinthGenerator-1.1.0.rbz)
 - [Stretch](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.0.0.rbz)
+- [Fillet](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Fillet-1.0.0.rbz)
+- [Shelf Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.0.0.rbz)
 
 Download the files, then in SketchUp open **Extensions > Extension Manager > Install Extension** and pick each one.
 If a plugin doesn't load, click the gear in Extension Manager, choose **Approve Unidentified Extensions** and restart SketchUp.
