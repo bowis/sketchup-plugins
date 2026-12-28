@@ -28,5 +28,17 @@
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.0.0.rbz",
     "sha256": "107fbf5e22a5c9d10f9e78c37f4ceac77ba4a5314e3ca8b2dec8cfb3e56f1ce8",
     "notes": "New: change the size of a desk or window without changing the thickness of its parts."
+  },
+  "Fillet": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Fillet-1.0.0.rbz",
+    "sha256": "026fa9a25fe28fda061832e656023d3c7bdae149ff4b151aeb69a4031ff9c744",
+    "notes": "New: Fillet rounds the corner between two lines, and Shelf Maker turns a rectangle into a shelf."
+  },
+  "Shelf Maker": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.0.0.rbz",
+    "sha256": "63b732c590cdc41e37836ba0ef67162b6c07920f90c99349e8a6d46bdd221da8",
+    "notes": "New: Fillet rounds the corner between two lines, and Shelf Maker turns a rectangle into a shelf."
   }
 }
