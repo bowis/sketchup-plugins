@@ -40,5 +40,17 @@
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.0.0.rbz",
     "sha256": "63b732c590cdc41e37836ba0ef67162b6c07920f90c99349e8a6d46bdd221da8",
     "notes": "New: Fillet rounds the corner between two lines, and Shelf Maker turns a rectangle into a shelf."
+  },
+  "Array Maker": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.0.0.rbz",
+    "sha256": "e415d55e41ca06ece70f18511bffd3756b71ae4ebc4a53ce75e45042b979e55e",
+    "notes": "First version"
+  },
+  "Align": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.0.0.rbz",
+    "sha256": "35bd29af02d7c64a99c3518a3b5ca54d7a6d26db5575a27db500fbf87e997f55",
+    "notes": "First version"
   }
 }
