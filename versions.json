@@ -42,15 +42,15 @@
     "notes": "New: Fillet rounds the corner between two lines, and Shelf Maker turns a rectangle into a shelf."
   },
   "Array Maker": {
-    "version": "1.0.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.0.0.rbz",
-    "sha256": "e415d55e41ca06ece70f18511bffd3756b71ae4ebc4a53ce75e45042b979e55e",
-    "notes": "First version"
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.1.0.rbz",
+    "sha256": "d4d0e0cf41759e2c84723a7504e0788b1bd8a6d844a6c8016fa8ffc4b71b17ac",
+    "notes": "The preview now shows through walls, and in Array Maker the arrows follow the columns and rows"
   },
   "Align": {
-    "version": "1.0.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.0.0.rbz",
-    "sha256": "35bd29af02d7c64a99c3518a3b5ca54d7a6d26db5575a27db500fbf87e997f55",
-    "notes": "First version"
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.1.0.rbz",
+    "sha256": "0e38b829242dcada254124a2dacdd1adc7c2473225dce3ba478c32b1b091a741",
+    "notes": "The preview now shows through walls, and in Array Maker the arrows follow the columns and rows"
   }
 }
