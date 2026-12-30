@@ -48,10 +48,10 @@
     "notes": "The preview now shows through walls, and in Array Maker the arrows follow the columns and rows"
   },
   "Align": {
-    "version": "1.1.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.1.0.rbz",
-    "sha256": "0e38b829242dcada254124a2dacdd1adc7c2473225dce3ba478c32b1b091a741",
-    "notes": "The preview now shows through walls, and in Array Maker the arrows follow the columns and rows"
+    "version": "1.2.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.2.0.rbz",
+    "sha256": "ed9c30f17a3d674f6530bdbade3f22655488f3190c885ed30f5023af8b5a4d60",
+    "notes": "New: put a circle or other flat shape square on the end of a line, ready for Follow Me"
   },
   "Center Point": {
     "version": "1.0.0",
