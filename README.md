@@ -9,6 +9,8 @@
 - [Shelf Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.0.0.rbz)
 - [Array Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.1.0.rbz)
 - [Align](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.1.0.rbz)
+- [Center Point](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.0.0.rbz)
+- [Straight Line](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/StraightLine-1.0.0.rbz)
 
 Download the files, then in SketchUp open **Extensions > Extension Manager > Install Extension** and pick each one.
 If a plugin doesn't load, click the gear in Extension Manager, choose **Approve Unidentified Extensions** and restart SketchUp.
