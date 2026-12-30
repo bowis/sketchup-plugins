@@ -1,10 +1,10 @@
 # SketchUp plugins
 
-- [Round Edges](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.2.1.rbz)
-- [Gap Finder](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.1.0.rbz)
+- [Round Edges](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.3.0.rbz)
+- [Gap Finder](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.1.1.rbz)
 - [Bend](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.1.0.rbz)
 - [Prostrive Plinth Generator](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ProstrivePlinthGenerator-1.1.0.rbz)
-- [Stretch](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.0.0.rbz)
+- [Stretch](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.1.0.rbz)
 - [Fillet](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Fillet-1.0.0.rbz)
 - [Shelf Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.0.0.rbz)
 - [Array Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.1.0.rbz)
