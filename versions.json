@@ -24,10 +24,10 @@
     "notes": "Corners are now cut the right way, and updates install themselves."
   },
   "Stretch": {
-    "version": "1.2.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.2.0.rbz",
-    "sha256": "a8aa452fc85e0a79893cc09bcfcc3a9244e8f5f92aa57c457162829302e17536",
-    "notes": "Table Maker is new. Array Maker: drag the copies along the line. Colored dots show which side you choose."
+    "version": "1.3.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.3.0.rbz",
+    "sha256": "5b8b2350e433e89c0b22a068fd22a109e20f003b4449fdcf6f707353361decbd",
+    "notes": "Array Maker: choose which side of the line the items stand on. Stretch: items can now get smaller than the space between their parts."
   },
   "Fillet": {
     "version": "1.0.0",
@@ -42,10 +42,10 @@
     "notes": "New: Fillet rounds the corner between two lines, and Shelf Maker turns a rectangle into a shelf."
   },
   "Array Maker": {
-    "version": "1.2.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.2.0.rbz",
-    "sha256": "6dc61ebd6a51f468d7e95ef6923cf661a792f28ba57e9f13f0ff5365103fb867",
-    "notes": "Table Maker is new. Array Maker: drag the copies along the line. Colored dots show which side you choose."
+    "version": "1.3.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.3.0.rbz",
+    "sha256": "ce41ca18e1d384a0b134a89f5b875e66f3683b9365409dd97a5d74dd4aa67fd8",
+    "notes": "Array Maker: choose which side of the line the items stand on. Stretch: items can now get smaller than the space between their parts."
   },
   "Align": {
     "version": "1.3.0",
