@@ -52,5 +52,17 @@
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.1.0.rbz",
     "sha256": "0e38b829242dcada254124a2dacdd1adc7c2473225dce3ba478c32b1b091a741",
     "notes": "The preview now shows through walls, and in Array Maker the arrows follow the columns and rows"
+  },
+  "Center Point": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.0.0.rbz",
+    "sha256": "547d40fb2ce4628dd9a83b1cc4880eda90412acb7a63a8cfa2ae409e6dfe471a",
+    "notes": "New: draw straight level lines, and move objects by their center"
+  },
+  "Straight Line": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/StraightLine-1.0.0.rbz",
+    "sha256": "3952fbdc4ce4c55a3d996ea9940897ec06d6e0afd6083a3df35ba8fb1d0cf251",
+    "notes": "New: draw straight level lines, and move objects by their center"
   }
 }
