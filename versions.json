@@ -1,15 +1,15 @@
 {
   "Round Edges": {
-    "version": "1.2.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.2.1.rbz",
-    "sha256": "c99e28381245475fc680bbe05fbdedfc75cd3dd22084ef834d5c3239ac41df58",
-    "notes": "Rounded edges now start out twice as smooth."
+    "version": "1.3.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.3.0.rbz",
+    "sha256": "6b79e5a04932d03e5242860429cde759c588d46f8d14515fc59d0b7950fd37de",
+    "notes": "Stretch no longer breaks round shapes and can hang lamps from the ceiling. Round Edges fits much larger sizes on curved cushions."
   },
   "Gap Finder": {
-    "version": "1.1.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.1.0.rbz",
-    "sha256": "656546ede8f0056f4a8829be8e680ee68425c641589231513af9bf8078dd8f46",
-    "notes": "Smoother pillows with Puff, Bend works on puffed shapes, and updates now install themselves."
+    "version": "1.1.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.1.1.rbz",
+    "sha256": "e3bcaed3229877bea82450099cbd651697a8fab286a13545b43447c91a48b41c",
+    "notes": "Stretch no longer breaks round shapes and can hang lamps from the ceiling. Round Edges fits much larger sizes on curved cushions."
   },
   "Bend": {
     "version": "1.1.0",
@@ -24,10 +24,10 @@
     "notes": "Corners are now cut the right way, and updates install themselves."
   },
   "Stretch": {
-    "version": "1.0.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.0.0.rbz",
-    "sha256": "107fbf5e22a5c9d10f9e78c37f4ceac77ba4a5314e3ca8b2dec8cfb3e56f1ce8",
-    "notes": "New: change the size of a desk or window without changing the thickness of its parts."
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.1.0.rbz",
+    "sha256": "34652f3218749bfec403fdf84a2e7241b6da8b62e49317641e44e40d2ce888e1",
+    "notes": "Stretch no longer breaks round shapes and can hang lamps from the ceiling. Round Edges fits much larger sizes on curved cushions."
   },
   "Fillet": {
     "version": "1.0.0",
