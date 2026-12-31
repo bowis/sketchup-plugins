@@ -82,5 +82,11 @@
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.2.0.rbz",
     "sha256": "949fc14f44abf01b261b2752bf3ae9cef19d1632b4e169934aada4f004f5364a",
     "notes": "New look in calm stone colours, and a new icon: a chair in an open box."
+  },
+  "Tile Maker": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileMaker-1.0.0.rbz",
+    "sha256": "a810b32903185f44bbf673d285643222b53dc96507894786c918a8a5796c10a9",
+    "notes": "First version: design tile patterns and use them as a material at real size."
   }
 }
