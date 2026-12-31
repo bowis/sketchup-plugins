@@ -70,5 +70,11 @@
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TableMaker-1.0.0.rbz",
     "sha256": "51c70f9ac38ebfba6839ba90f0b9a5035c17f47579dad52a1e7fcfb3a3b543a7",
     "notes": "Table Maker is new. Array Maker: drag the copies along the line. Colored dots show which side you choose."
+  },
+  "Material Bank": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialBank-1.0.0.rbz",
+    "sha256": "afe306d13c3c3230d0e6abd103746f6530d51127ab1ddfcb2497d35ad891ae05",
+    "notes": "New: Material Bank saves the wood, tile and metal materials of a model as .skm files."
   }
 }
