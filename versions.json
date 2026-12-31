@@ -80,7 +80,7 @@
   "Component Library": {
     "version": "1.0.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.0.0.rbz",
-    "sha256": "19108c5df55391e56d8da10cb727a571afb201328c879936ca7f154aa8e02203",
-    "notes": "New: Component Library shows your own folders of components in a window. Click one to place it, and turn it with the arrow keys."
+    "sha256": "719975f2e52b89b273757de41ee122fd44c8ab900e880ea0619b0b716c8931cb",
+    "notes": "New: Component Library shows your own folders of components in a window, with the ones you used last on top. Click one to place it, and turn it with the arrow keys."
   }
 }
