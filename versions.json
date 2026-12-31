@@ -1,86 +1,86 @@
 {
   "Round Edges": {
-    "version": "1.3.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.3.0.rbz",
-    "sha256": "6b79e5a04932d03e5242860429cde759c588d46f8d14515fc59d0b7950fd37de",
-    "notes": "Stretch no longer breaks round shapes and can hang lamps from the ceiling. Round Edges fits much larger sizes on curved cushions."
+    "version": "1.3.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.3.1.rbz",
+    "sha256": "fb04869d9c852940993e179e59ccc32dca4f93f2ae551fded1dd1bd29db6fdeb",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Gap Finder": {
-    "version": "1.1.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.1.1.rbz",
-    "sha256": "e3bcaed3229877bea82450099cbd651697a8fab286a13545b43447c91a48b41c",
-    "notes": "Stretch no longer breaks round shapes and can hang lamps from the ceiling. Round Edges fits much larger sizes on curved cushions."
+    "version": "1.1.2",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.1.2.rbz",
+    "sha256": "f1bf9bbbaad9cb6e9705a608fdb2cbeda96036e5becfbfb05b838c4e71f91519",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Bend": {
-    "version": "1.2.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.2.0.rbz",
-    "sha256": "c8a81d11ac2e9befd06b874c43b6b24874dbd9171135ed836ef0bb924f229971",
-    "notes": "Table Maker is new. Array Maker: drag the copies along the line. Colored dots show which side you choose."
+    "version": "1.2.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.2.1.rbz",
+    "sha256": "b4ae4119e6b0b3b77d6e95af34182c94a6dab1120f02e840b3312995102da5d1",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Prostrive Plinth Generator": {
-    "version": "1.1.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ProstrivePlinthGenerator-1.1.0.rbz",
-    "sha256": "72c6bab65cc81114a928db23bc4b316f4b0fc320666453bfac46139a4a36e777",
-    "notes": "Corners are now cut the right way, and updates install themselves."
+    "version": "1.1.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ProstrivePlinthGenerator-1.1.1.rbz",
+    "sha256": "0d8c888b2c07531a27d02ca00ca0bb9403fa47e02a40e0d7b85abafb31521831",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Stretch": {
-    "version": "1.3.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.3.0.rbz",
-    "sha256": "5b8b2350e433e89c0b22a068fd22a109e20f003b4449fdcf6f707353361decbd",
-    "notes": "Array Maker: choose which side of the line the items stand on. Stretch: items can now get smaller than the space between their parts."
+    "version": "1.3.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.3.1.rbz",
+    "sha256": "dfb972b1c17705b458e1677874d5525af891d15eb3c6f0d91532dfa99df41416",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Fillet": {
-    "version": "1.0.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Fillet-1.0.0.rbz",
-    "sha256": "026fa9a25fe28fda061832e656023d3c7bdae149ff4b151aeb69a4031ff9c744",
-    "notes": "New: Fillet rounds the corner between two lines, and Shelf Maker turns a rectangle into a shelf."
+    "version": "1.0.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Fillet-1.0.1.rbz",
+    "sha256": "27a5b890c5f850990667d2abb4418028f8afe9b4b1521568255181006fca247b",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Shelf Maker": {
-    "version": "1.0.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.0.0.rbz",
-    "sha256": "63b732c590cdc41e37836ba0ef67162b6c07920f90c99349e8a6d46bdd221da8",
-    "notes": "New: Fillet rounds the corner between two lines, and Shelf Maker turns a rectangle into a shelf."
+    "version": "1.0.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.0.1.rbz",
+    "sha256": "361a2ed1c07ad2d6c60ffc5449ee41beca313d2133170711e9bb59ddaf6bc076",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Array Maker": {
-    "version": "1.3.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.3.0.rbz",
-    "sha256": "ce41ca18e1d384a0b134a89f5b875e66f3683b9365409dd97a5d74dd4aa67fd8",
-    "notes": "Array Maker: choose which side of the line the items stand on. Stretch: items can now get smaller than the space between their parts."
+    "version": "1.3.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.3.1.rbz",
+    "sha256": "abffded9bd847ab11dfe8195ea59d9d921cabed5370849df345db4c5b0f112f8",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Align": {
-    "version": "1.3.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.3.0.rbz",
-    "sha256": "21cda6f4661f86aa303d66c6019a6f420639c3c64d92a88b3addcccfe5a7ab55",
-    "notes": "Table Maker is new. Array Maker: drag the copies along the line. Colored dots show which side you choose."
+    "version": "1.3.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.3.1.rbz",
+    "sha256": "d940201ce2c5529d5b7708c19132ab020182bef770581838ca93f1451075ee64",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Center Point": {
-    "version": "1.0.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.0.0.rbz",
-    "sha256": "547d40fb2ce4628dd9a83b1cc4880eda90412acb7a63a8cfa2ae409e6dfe471a",
-    "notes": "New: draw straight level lines, and move objects by their center"
+    "version": "1.0.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.0.1.rbz",
+    "sha256": "5e922647cdd1ed8cd1a123ea044d31e0d74e6e9bc00b0892dc739fa884139675",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Straight Line": {
-    "version": "1.0.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/StraightLine-1.0.0.rbz",
-    "sha256": "3952fbdc4ce4c55a3d996ea9940897ec06d6e0afd6083a3df35ba8fb1d0cf251",
-    "notes": "New: draw straight level lines, and move objects by their center"
+    "version": "1.0.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/StraightLine-1.0.1.rbz",
+    "sha256": "3c80ceddf10e4219037dd1f88a33d2034fcc146a5444be5a0071646e7ee5a7b2",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Table Maker": {
-    "version": "1.0.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TableMaker-1.0.0.rbz",
-    "sha256": "51c70f9ac38ebfba6839ba90f0b9a5035c17f47579dad52a1e7fcfb3a3b543a7",
-    "notes": "Table Maker is new. Array Maker: drag the copies along the line. Colored dots show which side you choose."
+    "version": "1.0.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TableMaker-1.0.1.rbz",
+    "sha256": "c2141a66045643407a025c80d3e93c7937190adaf7df899a4224a2fa79c95882",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Material Bank": {
-    "version": "1.0.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialBank-1.0.0.rbz",
-    "sha256": "afe306d13c3c3230d0e6abd103746f6530d51127ab1ddfcb2497d35ad891ae05",
-    "notes": "New: Material Bank saves the wood, tile and metal materials of a model as .skm files."
+    "version": "1.0.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialBank-1.0.1.rbz",
+    "sha256": "21faeea5e8745f200eda089be0100566f30a86d79fd31546ee911fe7b7a1aadb",
+    "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Component Library": {
-    "version": "1.1.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.1.0.rbz",
-    "sha256": "2f566ff3c5344ec6377d1445900a00d8e4370a7b7e5dc6c55b1c72835eb28e91",
-    "notes": "Component Library has a new look, shows the real product at your cursor, and can be minimised and made full screen."
+    "version": "1.2.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.2.0.rbz",
+    "sha256": "949fc14f44abf01b261b2752bf3ae9cef19d1632b4e169934aada4f004f5364a",
+    "notes": "New look in calm stone colours, and a new icon: a chair in an open box."
   }
 }
