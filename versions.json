@@ -78,9 +78,9 @@
     "notes": "New: Material Bank saves the wood, tile and metal materials of a model as .skm files."
   },
   "Component Library": {
-    "version": "1.0.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.0.0.rbz",
-    "sha256": "106e538ee167773ef8e04e3612aed47c81ca800c7c1294fe2ebfedc58634c815",
-    "notes": "New: Component Library shows your own folders of components in a window, with the ones you used last on top. Click one to place it, and turn it with the arrow keys."
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.1.0.rbz",
+    "sha256": "2f566ff3c5344ec6377d1445900a00d8e4370a7b7e5dc6c55b1c72835eb28e91",
+    "notes": "Component Library has a new look, shows the real product at your cursor, and can be minimised and made full screen."
   }
 }
