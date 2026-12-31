@@ -84,9 +84,9 @@
     "notes": "New look in calm stone colours, and a new icon: a chair in an open box."
   },
   "Tile Maker": {
-    "version": "1.1.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileMaker-1.1.0.rbz",
-    "sha256": "0736d62d1df2baef80c539facce5a162ca7c05e4807df32f7f97062f28ced86b",
-    "notes": "New tabs: In model, to change designs later, and Saved, for designs you see in every model. 13 more patterns, including kitkat. Mosa and Moods tiles only offer the sizes they are sold in."
+    "version": "1.2.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileMaker-1.2.0.rbz",
+    "sha256": "d7f6b942a01597d768c2eef66d398abee7f4d46061f6a6765f501d9092ac52ba",
+    "notes": "New: gloss. Make always gives you the bucket. Colours you change in SketchUp's Edit panel now show up in the In model tab."
   }
 }
