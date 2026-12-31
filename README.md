@@ -14,7 +14,7 @@
 - [Table Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TableMaker-1.0.1.rbz)
 - [Material Bank](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialBank-1.0.1.rbz)
 - [Component Library](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.2.0.rbz)
-- [Tile Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileMaker-1.3.1.rbz)
+- [Tile Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileMaker-1.4.0.rbz)
 
 Download the files, then in SketchUp open **Extensions > Extension Manager > Install Extension** and pick each one.
 If a plugin doesn't load, click the gear in Extension Manager, choose **Approve Unidentified Extensions** and restart SketchUp.

@@ -84,9 +84,9 @@
     "notes": "New look in calm stone colours, and a new icon: a chair in an open box."
   },
   "Tile Maker": {
-    "version": "1.3.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileMaker-1.3.1.rbz",
-    "sha256": "52e4b5725ec50845e1ba195814fd7657f97626af626424ae1dc38d01bdf97ec1",
-    "notes": "Works with the new tile folder: mosaics that are now single tiles get the size of one tile."
+    "version": "1.4.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileMaker-1.4.0.rbz",
+    "sha256": "4d27c1365abff0ce7e5fd15efb0b816e5f4f3ca937e64b990e20e3b79ad3a27a",
+    "notes": "The grout menu shows every colour next to its name, with a search box. Also works with the new folder of single mosaic tiles."
   }
 }
