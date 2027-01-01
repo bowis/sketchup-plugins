@@ -130,5 +130,11 @@
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileDesigner-1.5.0.rbz",
     "sha256": "db1194ac5f536937b69135116fa1627dfa1e5b8843f45ec44ab808370fb727db",
     "notes": "New look in pink, a new icon and shorter texts. It is now called Tile Designer."
+  },
+  "Model Scan": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ModelScan-1.0.0.rbz",
+    "sha256": "b13289cc1460019854c9ef455a832fb58fc4c33d3f9f0612c3753290f5a5e3b6",
+    "notes": "First version: scans the whole model and shows what makes it big or slow, and what could cause problems."
   }
 }
