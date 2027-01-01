@@ -9,7 +9,7 @@
 - [Shelf Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.1.0.rbz)
 - [Array](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Array-1.4.0.rbz)
 - [Align](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.4.0.rbz)
-- [Center Point](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.1.0.rbz)
+- [Center Point](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.2.0.rbz)
 - [Straight Line](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/StraightLine-1.1.0.rbz)
 - [Bench Table](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/BenchTable-1.1.0.rbz)
 - [Material Extraction](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialExtraction-1.1.0.rbz)
