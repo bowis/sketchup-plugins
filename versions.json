@@ -54,10 +54,10 @@
     "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Center Point": {
-    "version": "1.0.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.0.1.rbz",
-    "sha256": "5e922647cdd1ed8cd1a123ea044d31e0d74e6e9bc00b0892dc739fa884139675",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.1.0.rbz",
+    "sha256": "b5940d2e2f7549e3514613b2b8920c78772e5b4352f61f2a8e32dfd1a0bd6e25",
+    "notes": "Center marks now go in their own tag called centerpoint, so you can hide them all at once."
   },
   "Straight Line": {
     "version": "1.0.1",
