@@ -42,10 +42,10 @@
     "notes": "New look: calm stone colours, with burgundy instead of orange."
   },
   "Array Maker": {
-    "version": "1.3.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.3.1.rbz",
-    "sha256": "abffded9bd847ab11dfe8195ea59d9d921cabed5370849df345db4c5b0f112f8",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
+    "version": "1.4.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.4.0.rbz",
+    "sha256": "8c3651776121e176123675bbdf4523ed4271d83fb451145f6125594c9506db55",
+    "notes": "Detailed items such as chairs now show as the real object while you work, and everything can face inward, for example around a table."
   },
   "Align": {
     "version": "1.3.1",
