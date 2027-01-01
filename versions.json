@@ -24,10 +24,10 @@
     "notes": "New: bend text and objects along any line, with bent or straight letters."
   },
   "Ceiling Maker": {
-    "version": "1.0.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CeilingMaker-1.0.1.rbz",
-    "sha256": "d7fbd63f3fbe8412522809f016d883da1951f08362efa723ed76d5d1b27bd580",
-    "notes": "First version: suspended ceilings with lights and vents, and open ceilings with ducts and pipes."
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CeilingMaker-1.1.0.rbz",
+    "sha256": "9672c268415d9026e1236bd42256bf400492bd03fdbf8e50742dc9f76617d3f9",
+    "notes": "Thin lines between the tiles, any colour for the system, pick the start of the tiles in your model, and better vents and speakers."
   },
   "Center Point": {
     "version": "1.2.0",
