@@ -18,10 +18,10 @@
     "notes": "New look in pink, a new icon and shorter texts. It is now called Array."
   },
   "Bend": {
-    "version": "1.3.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.3.0.rbz",
-    "sha256": "c3f9b7bfe543e6f2f06d00459aa80d0d4320bf7a753ff6f81dcf6f57f8b59968",
-    "notes": "New look in pink, a new icon and shorter texts."
+    "version": "1.4.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.4.0.rbz",
+    "sha256": "d32312234068d8cc52c72071a6d7f9e13388f4c193b2d308cd42c24572200543",
+    "notes": "New: bend text and objects along any line, with bent or straight letters."
   },
   "Center Point": {
     "version": "1.2.0",

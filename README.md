@@ -2,7 +2,7 @@
 
 - [Round & Puff](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundAndPuff-1.4.0.rbz)
 - [Gap Finder](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.2.0.rbz)
-- [Bend](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.3.0.rbz)
+- [Bend](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.4.0.rbz)
 - [Plinth](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Plinth-1.2.0.rbz)
 - [Stretch](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.4.0.rbz)
 - [Fillet](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Fillet-1.1.0.rbz)
