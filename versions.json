@@ -6,16 +6,16 @@
     "notes": "New look in pink, a new icon and shorter texts."
   },
   "Array": {
-    "version": "1.4.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Array-1.4.0.rbz",
-    "sha256": "322b8af9f0b89a40d3a229ca2196860241b27489cf275cd88b9f56f3224d2ea5",
-    "notes": "New look in pink, a new icon and shorter texts. It is now called Array."
+    "version": "1.5.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Array-1.5.0.rbz",
+    "sha256": "db3c1acfee6bd45ea4f0cc6fb51184c02e1e52aaef8d8f4a468fa8ff38284d32",
+    "notes": "You now see the real objects while you work, and items can face inward, for example chairs around a table."
   },
   "Array Maker": {
-    "version": "1.4.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Array-1.4.0.rbz",
-    "sha256": "322b8af9f0b89a40d3a229ca2196860241b27489cf275cd88b9f56f3224d2ea5",
-    "notes": "New look in pink, a new icon and shorter texts. It is now called Array."
+    "version": "1.5.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Array-1.5.0.rbz",
+    "sha256": "db3c1acfee6bd45ea4f0cc6fb51184c02e1e52aaef8d8f4a468fa8ff38284d32",
+    "notes": "You now see the real objects while you work, and items can face inward, for example chairs around a table."
   },
   "Bend": {
     "version": "1.4.0",
