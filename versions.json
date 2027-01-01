@@ -88,5 +88,11 @@
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileMaker-1.4.0.rbz",
     "sha256": "4d27c1365abff0ce7e5fd15efb0b816e5f4f3ca937e64b990e20e3b79ad3a27a",
     "notes": "The grout menu shows every colour next to its name, with a search box. Also works with the new folder of single mosaic tiles."
+  },
+  "Ceiling Maker": {
+    "version": "1.0.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CeilingMaker-1.0.0.rbz",
+    "sha256": "5512d2c6d69326343906e6b237c7d09eea5c079f47382197bd57bd084cea0103",
+    "notes": "First version: suspended ceilings with lights and vents, and open ceilings with ducts and pipes."
   }
 }
