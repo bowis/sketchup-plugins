@@ -2,127 +2,127 @@
   "Align": {
     "version": "1.4.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.4.0.rbz",
-    "sha256": "59a07b2dd5a7ee9586931b54fa40460542fc793cf91500c2990af7d9c58d9882",
-    "notes": "New look in pink, with a new icon."
+    "sha256": "fff61ea93e793278b75340994c8a9900dc529b3f8377d9fa8be72be87d56dbe7",
+    "notes": "New look in pink, a new icon and shorter texts."
   },
   "Array": {
     "version": "1.4.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Array-1.4.0.rbz",
-    "sha256": "f92e196f531a71902dc78b4dde7296a8abf87572add9b09a75312252ade89324",
-    "notes": "New look in pink, with a new icon. It is now called Array."
+    "sha256": "58ab7ece63e3aa49090fef50e33ec6a8744d152eedc17ca0756328f187ec52e4",
+    "notes": "New look in pink, a new icon and shorter texts. It is now called Array."
   },
   "Array Maker": {
     "version": "1.4.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Array-1.4.0.rbz",
-    "sha256": "f92e196f531a71902dc78b4dde7296a8abf87572add9b09a75312252ade89324",
-    "notes": "New look in pink, with a new icon. It is now called Array."
+    "sha256": "58ab7ece63e3aa49090fef50e33ec6a8744d152eedc17ca0756328f187ec52e4",
+    "notes": "New look in pink, a new icon and shorter texts. It is now called Array."
   },
   "Bend": {
     "version": "1.3.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.3.0.rbz",
-    "sha256": "0b629181cf79433c57854ee8692421d88b9e0fc42c7b8799326831d0b7611874",
-    "notes": "New look in pink, with a new icon."
+    "sha256": "514cb46ff014370f701de15c07b5a2af0428a7724fcfbb54d89e8e6137c434ea",
+    "notes": "New look in pink, a new icon and shorter texts."
   },
   "Center Point": {
     "version": "1.1.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.1.0.rbz",
-    "sha256": "2ed6b29a0146d1d48294f66a102348cc44519bbce49798fbfa0c9b8f0d637ea6",
-    "notes": "New look in pink, with a new icon."
+    "sha256": "a0f2188b7dddf70f785530607268aa67604f09f26f1c5033176296adb0c3c361",
+    "notes": "New look in pink, a new icon and shorter texts."
   },
   "Component Library": {
     "version": "1.3.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.3.0.rbz",
-    "sha256": "3d1767b39098473185a72718db5c7cf1727a04134c765a71c85a23d249901b73",
-    "notes": "New look in pink, with a new icon."
+    "sha256": "7f5fc7e45751c5e5faf2204d1e889480679774f05a79d3e566f58ed0352f07f6",
+    "notes": "New look in pink, a new icon and shorter texts."
   },
   "Fillet": {
     "version": "1.1.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Fillet-1.1.0.rbz",
-    "sha256": "6873d0c764d4401dcd67b496d5caa6027d1a24bfa2751412d0d7f771d2595119",
-    "notes": "New look in pink, with a new icon."
+    "sha256": "64243976017dc9b9aba688b16aedeaed26df87556a3c10d5586ea44be385ba62",
+    "notes": "New look in pink, a new icon and shorter texts."
   },
   "Gap Finder": {
     "version": "1.2.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.2.0.rbz",
-    "sha256": "6b48480b50518ea37092ba558f7b03f5b3133feac7ae9205e5ceb58ab384249b",
-    "notes": "New look in pink, with a new icon."
+    "sha256": "5796d31c3166680c94b8913426db1ecf4ca7891acabd96e4ee0dac97efeb228e",
+    "notes": "New look in pink, a new icon and shorter texts."
   },
   "Material Extraction": {
     "version": "1.1.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialExtraction-1.1.0.rbz",
-    "sha256": "a4662d8e3e9e7779a1cbb0eb63ab6398acf2b3816489b3bf182f79eb8ffa5d0b",
-    "notes": "New look in pink, with a new icon. It is now called Material Extraction."
+    "sha256": "729a5211f3bdaff14b42072e03afbd020dc79d81f64702135d52296e0cbf6f4a",
+    "notes": "New look in pink, a new icon and shorter texts. It is now called Material Extraction."
   },
   "Material Bank": {
     "version": "1.1.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialExtraction-1.1.0.rbz",
-    "sha256": "a4662d8e3e9e7779a1cbb0eb63ab6398acf2b3816489b3bf182f79eb8ffa5d0b",
-    "notes": "New look in pink, with a new icon. It is now called Material Extraction."
+    "sha256": "729a5211f3bdaff14b42072e03afbd020dc79d81f64702135d52296e0cbf6f4a",
+    "notes": "New look in pink, a new icon and shorter texts. It is now called Material Extraction."
   },
   "Plinth": {
     "version": "1.2.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Plinth-1.2.0.rbz",
-    "sha256": "67986f09d492a57f5e34929a203b10b29d315d6ba21af0449ddf5c5ecf81d0f2",
+    "sha256": "ff2901b85f1717355a5d44e59c27c768bf6064dc0a8aa4ac505ea5d8658aeafe",
     "notes": "New look in pink, a new icon and its own window. It is now called Plinth."
   },
   "Prostrive Plinth Generator": {
     "version": "1.2.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Plinth-1.2.0.rbz",
-    "sha256": "67986f09d492a57f5e34929a203b10b29d315d6ba21af0449ddf5c5ecf81d0f2",
+    "sha256": "ff2901b85f1717355a5d44e59c27c768bf6064dc0a8aa4ac505ea5d8658aeafe",
     "notes": "New look in pink, a new icon and its own window. It is now called Plinth."
   },
   "Round & Puff": {
     "version": "1.4.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundAndPuff-1.4.0.rbz",
-    "sha256": "9f20826dfb67e6ecc89d431f4eb491d0c87b1444407219a2603b420cedaf3a91",
-    "notes": "New look in pink, with a new icon. It is now called Round & Puff."
+    "sha256": "ec99fdcd10d63ea826d39bb0490ea1f56962f1fe4457e074ac6f8e9259b4549d",
+    "notes": "New look in pink, a new icon and shorter texts. It is now called Round & Puff."
   },
   "Round Edges": {
     "version": "1.4.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundAndPuff-1.4.0.rbz",
-    "sha256": "9f20826dfb67e6ecc89d431f4eb491d0c87b1444407219a2603b420cedaf3a91",
-    "notes": "New look in pink, with a new icon. It is now called Round & Puff."
+    "sha256": "ec99fdcd10d63ea826d39bb0490ea1f56962f1fe4457e074ac6f8e9259b4549d",
+    "notes": "New look in pink, a new icon and shorter texts. It is now called Round & Puff."
   },
   "Shelf Maker": {
     "version": "1.1.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.1.0.rbz",
-    "sha256": "6e03b122f6f0dd15db227fa9e6bb2d655969ba1e3c23fb7f8edb274dd77997f8",
-    "notes": "New look in pink, with a new icon."
+    "sha256": "38c59f6dcf5342a06a011a6cc835a0756b1aa3f6490f9b69703d71647ea8127d",
+    "notes": "New look in pink, a new icon and shorter texts."
   },
   "Straight Line": {
     "version": "1.1.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/StraightLine-1.1.0.rbz",
-    "sha256": "facf57627f951218381c03cb80ae14e2a45e2adf584db1974ccaa4530cfad097",
-    "notes": "New look in pink, with a new icon."
+    "sha256": "8e4fea1c840e6b6c977893453c26d3fbc224fc727b1de82adf03b3fdf4bbccb2",
+    "notes": "New look in pink, a new icon and shorter texts."
   },
   "Stretch": {
     "version": "1.4.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.4.0.rbz",
-    "sha256": "c49578683ebe43bf0a913f795d985ff051c42eb90149e02e9e9dbd3cc288f995",
-    "notes": "New look in pink, with a new icon."
+    "sha256": "7cd625369f51354a761ebadfff4373cdde088d41cba46303f5a469f2c6816d1b",
+    "notes": "New look in pink, a new icon and shorter texts."
   },
   "Bench Table": {
     "version": "1.1.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/BenchTable-1.1.0.rbz",
-    "sha256": "694f384c6b26cc2dc62c522b659463092759f8c9b5fd9c2ee61c2e491ced2e44",
-    "notes": "New look in pink, with a new icon. It is now called Bench Table."
+    "sha256": "fb15bebeffe8f42a0e43e4e0dabb8fc91c96c483f10302db6c3d0607f245471b",
+    "notes": "New look in pink, a new icon and shorter texts. It is now called Bench Table."
   },
   "Table Maker": {
     "version": "1.1.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/BenchTable-1.1.0.rbz",
-    "sha256": "694f384c6b26cc2dc62c522b659463092759f8c9b5fd9c2ee61c2e491ced2e44",
-    "notes": "New look in pink, with a new icon. It is now called Bench Table."
+    "sha256": "fb15bebeffe8f42a0e43e4e0dabb8fc91c96c483f10302db6c3d0607f245471b",
+    "notes": "New look in pink, a new icon and shorter texts. It is now called Bench Table."
   },
   "Tile Designer": {
     "version": "1.5.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileDesigner-1.5.0.rbz",
-    "sha256": "d32753f83de123fbd1b38f176213f54ad27a874d9776bea959a2fe9a217b431b",
-    "notes": "New look in pink, with a new icon. It is now called Tile Designer."
+    "sha256": "fa46e3c990b4b640c11cfc28926342e0388cfe2fd6bee24eff92e98cc4fe04ed",
+    "notes": "New look in pink, a new icon and shorter texts. It is now called Tile Designer."
   },
   "Tile Maker": {
     "version": "1.5.0",
     "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileDesigner-1.5.0.rbz",
-    "sha256": "d32753f83de123fbd1b38f176213f54ad27a874d9776bea959a2fe9a217b431b",
-    "notes": "New look in pink, with a new icon. It is now called Tile Designer."
+    "sha256": "fa46e3c990b4b640c11cfc28926342e0388cfe2fd6bee24eff92e98cc4fe04ed",
+    "notes": "New look in pink, a new icon and shorter texts. It is now called Tile Designer."
   }
 }
