@@ -1,92 +1,128 @@
 {
-  "Round Edges": {
-    "version": "1.3.2",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundEdges-1.3.2.rbz",
-    "sha256": "9d46240169fa8f6c4d4cfe7cf5103f4e6e1bc50ff07a969093b61b66e3e620cf",
-    "notes": "New icon: a block with one rounded edge."
+  "Align": {
+    "version": "1.4.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.4.0.rbz",
+    "sha256": "59a07b2dd5a7ee9586931b54fa40460542fc793cf91500c2990af7d9c58d9882",
+    "notes": "New look in pink, with a new icon."
   },
-  "Gap Finder": {
-    "version": "1.1.3",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.1.3.rbz",
-    "sha256": "713662fb130453a950107168af9d0c74451a859a5cc1a70af8a20eb4b9add79c",
-    "notes": "The circle in the icon is now burgundy."
-  },
-  "Bend": {
-    "version": "1.2.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.2.1.rbz",
-    "sha256": "b4ae4119e6b0b3b77d6e95af34182c94a6dab1120f02e840b3312995102da5d1",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
-  },
-  "Prostrive Plinth Generator": {
-    "version": "1.1.2",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ProstrivePlinthGenerator-1.1.2.rbz",
-    "sha256": "9a7eebd8d00c420d24b14763c28e4377122317b83a031a2733a558d8047dccbf",
-    "notes": "New icon: the corner of a room with skirting."
-  },
-  "Stretch": {
-    "version": "1.3.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.3.1.rbz",
-    "sha256": "dfb972b1c17705b458e1677874d5525af891d15eb3c6f0d91532dfa99df41416",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
-  },
-  "Fillet": {
-    "version": "1.0.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Fillet-1.0.1.rbz",
-    "sha256": "27a5b890c5f850990667d2abb4418028f8afe9b4b1521568255181006fca247b",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
-  },
-  "Shelf Maker": {
-    "version": "1.0.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.0.1.rbz",
-    "sha256": "361a2ed1c07ad2d6c60ffc5449ee41beca313d2133170711e9bb59ddaf6bc076",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
+  "Array": {
+    "version": "1.4.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Array-1.4.0.rbz",
+    "sha256": "f92e196f531a71902dc78b4dde7296a8abf87572add9b09a75312252ade89324",
+    "notes": "New look in pink, with a new icon. It is now called Array."
   },
   "Array Maker": {
-    "version": "1.3.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ArrayMaker-1.3.1.rbz",
-    "sha256": "abffded9bd847ab11dfe8195ea59d9d921cabed5370849df345db4c5b0f112f8",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
+    "version": "1.4.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Array-1.4.0.rbz",
+    "sha256": "f92e196f531a71902dc78b4dde7296a8abf87572add9b09a75312252ade89324",
+    "notes": "New look in pink, with a new icon. It is now called Array."
   },
-  "Align": {
-    "version": "1.3.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Align-1.3.1.rbz",
-    "sha256": "d940201ce2c5529d5b7708c19132ab020182bef770581838ca93f1451075ee64",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
+  "Bend": {
+    "version": "1.3.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Bend-1.3.0.rbz",
+    "sha256": "0b629181cf79433c57854ee8692421d88b9e0fc42c7b8799326831d0b7611874",
+    "notes": "New look in pink, with a new icon."
   },
   "Center Point": {
-    "version": "1.0.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.0.1.rbz",
-    "sha256": "5e922647cdd1ed8cd1a123ea044d31e0d74e6e9bc00b0892dc739fa884139675",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
-  },
-  "Straight Line": {
-    "version": "1.0.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/StraightLine-1.0.1.rbz",
-    "sha256": "3c80ceddf10e4219037dd1f88a33d2034fcc146a5444be5a0071646e7ee5a7b2",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
-  },
-  "Table Maker": {
-    "version": "1.0.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TableMaker-1.0.1.rbz",
-    "sha256": "c2141a66045643407a025c80d3e93c7937190adaf7df899a4224a2fa79c95882",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
-  },
-  "Material Bank": {
-    "version": "1.0.1",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialBank-1.0.1.rbz",
-    "sha256": "21faeea5e8745f200eda089be0100566f30a86d79fd31546ee911fe7b7a1aadb",
-    "notes": "New look: calm stone colours, with burgundy instead of orange."
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CenterPoint-1.1.0.rbz",
+    "sha256": "2ed6b29a0146d1d48294f66a102348cc44519bbce49798fbfa0c9b8f0d637ea6",
+    "notes": "New look in pink, with a new icon."
   },
   "Component Library": {
+    "version": "1.3.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.3.0.rbz",
+    "sha256": "3d1767b39098473185a72718db5c7cf1727a04134c765a71c85a23d249901b73",
+    "notes": "New look in pink, with a new icon."
+  },
+  "Fillet": {
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Fillet-1.1.0.rbz",
+    "sha256": "6873d0c764d4401dcd67b496d5caa6027d1a24bfa2751412d0d7f771d2595119",
+    "notes": "New look in pink, with a new icon."
+  },
+  "Gap Finder": {
     "version": "1.2.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.2.0.rbz",
-    "sha256": "949fc14f44abf01b261b2752bf3ae9cef19d1632b4e169934aada4f004f5364a",
-    "notes": "New look in calm stone colours, and a new icon: a chair in an open box."
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/GapFinder-1.2.0.rbz",
+    "sha256": "6b48480b50518ea37092ba558f7b03f5b3133feac7ae9205e5ceb58ab384249b",
+    "notes": "New look in pink, with a new icon."
+  },
+  "Material Extraction": {
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialExtraction-1.1.0.rbz",
+    "sha256": "a4662d8e3e9e7779a1cbb0eb63ab6398acf2b3816489b3bf182f79eb8ffa5d0b",
+    "notes": "New look in pink, with a new icon. It is now called Material Extraction."
+  },
+  "Material Bank": {
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialExtraction-1.1.0.rbz",
+    "sha256": "a4662d8e3e9e7779a1cbb0eb63ab6398acf2b3816489b3bf182f79eb8ffa5d0b",
+    "notes": "New look in pink, with a new icon. It is now called Material Extraction."
+  },
+  "Plinth": {
+    "version": "1.2.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Plinth-1.2.0.rbz",
+    "sha256": "67986f09d492a57f5e34929a203b10b29d315d6ba21af0449ddf5c5ecf81d0f2",
+    "notes": "New look in pink, a new icon and its own window. It is now called Plinth."
+  },
+  "Prostrive Plinth Generator": {
+    "version": "1.2.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Plinth-1.2.0.rbz",
+    "sha256": "67986f09d492a57f5e34929a203b10b29d315d6ba21af0449ddf5c5ecf81d0f2",
+    "notes": "New look in pink, a new icon and its own window. It is now called Plinth."
+  },
+  "Round & Puff": {
+    "version": "1.4.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundAndPuff-1.4.0.rbz",
+    "sha256": "9f20826dfb67e6ecc89d431f4eb491d0c87b1444407219a2603b420cedaf3a91",
+    "notes": "New look in pink, with a new icon. It is now called Round & Puff."
+  },
+  "Round Edges": {
+    "version": "1.4.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/RoundAndPuff-1.4.0.rbz",
+    "sha256": "9f20826dfb67e6ecc89d431f4eb491d0c87b1444407219a2603b420cedaf3a91",
+    "notes": "New look in pink, with a new icon. It is now called Round & Puff."
+  },
+  "Shelf Maker": {
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ShelfMaker-1.1.0.rbz",
+    "sha256": "6e03b122f6f0dd15db227fa9e6bb2d655969ba1e3c23fb7f8edb274dd77997f8",
+    "notes": "New look in pink, with a new icon."
+  },
+  "Straight Line": {
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/StraightLine-1.1.0.rbz",
+    "sha256": "facf57627f951218381c03cb80ae14e2a45e2adf584db1974ccaa4530cfad097",
+    "notes": "New look in pink, with a new icon."
+  },
+  "Stretch": {
+    "version": "1.4.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/Stretch-1.4.0.rbz",
+    "sha256": "c49578683ebe43bf0a913f795d985ff051c42eb90149e02e9e9dbd3cc288f995",
+    "notes": "New look in pink, with a new icon."
+  },
+  "Bench Table": {
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/BenchTable-1.1.0.rbz",
+    "sha256": "694f384c6b26cc2dc62c522b659463092759f8c9b5fd9c2ee61c2e491ced2e44",
+    "notes": "New look in pink, with a new icon. It is now called Bench Table."
+  },
+  "Table Maker": {
+    "version": "1.1.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/BenchTable-1.1.0.rbz",
+    "sha256": "694f384c6b26cc2dc62c522b659463092759f8c9b5fd9c2ee61c2e491ced2e44",
+    "notes": "New look in pink, with a new icon. It is now called Bench Table."
+  },
+  "Tile Designer": {
+    "version": "1.5.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileDesigner-1.5.0.rbz",
+    "sha256": "d32753f83de123fbd1b38f176213f54ad27a874d9776bea959a2fe9a217b431b",
+    "notes": "New look in pink, with a new icon. It is now called Tile Designer."
   },
   "Tile Maker": {
-    "version": "1.4.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileMaker-1.4.0.rbz",
-    "sha256": "4d27c1365abff0ce7e5fd15efb0b816e5f4f3ca937e64b990e20e3b79ad3a27a",
-    "notes": "The grout menu shows every colour next to its name, with a search box. Also works with the new folder of single mosaic tiles."
+    "version": "1.5.0",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileDesigner-1.5.0.rbz",
+    "sha256": "d32753f83de123fbd1b38f176213f54ad27a874d9776bea959a2fe9a217b431b",
+    "notes": "New look in pink, with a new icon. It is now called Tile Designer."
   }
 }
