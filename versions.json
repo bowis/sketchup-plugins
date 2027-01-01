@@ -108,16 +108,16 @@
     "notes": "New look in pink, a new icon and shorter texts."
   },
   "Bench Table": {
-    "version": "1.1.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/BenchTable-1.1.0.rbz",
-    "sha256": "0bdee745a052c21e2d0d0ac52aca5326971805ce6eb96d09910ee2b9c446fc33",
-    "notes": "New look in pink, a new icon and shorter texts. It is now called Bench Table."
+    "version": "1.1.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/BenchTable-1.1.1.rbz",
+    "sha256": "80c9509d0b77f28498017839b809f6dd8de687eaa56d86fdf41b55924619f18d",
+    "notes": "Arms and plates now attach properly to rounded and puffed sofas."
   },
   "Table Maker": {
-    "version": "1.1.0",
-    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/BenchTable-1.1.0.rbz",
-    "sha256": "0bdee745a052c21e2d0d0ac52aca5326971805ce6eb96d09910ee2b9c446fc33",
-    "notes": "New look in pink, a new icon and shorter texts. It is now called Bench Table."
+    "version": "1.1.1",
+    "file": "https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/BenchTable-1.1.1.rbz",
+    "sha256": "80c9509d0b77f28498017839b809f6dd8de687eaa56d86fdf41b55924619f18d",
+    "notes": "Arms and plates now attach properly to rounded and puffed sofas."
   },
   "Tile Designer": {
     "version": "1.5.0",
