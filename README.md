@@ -15,8 +15,12 @@
 - [Material Extraction](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/MaterialExtraction-1.1.0.rbz)
 - [Component Library](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ComponentLibrary-1.3.0.rbz)
 - [Tile Designer](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/TileDesigner-1.5.0.rbz)
+<<<<<<< HEAD
 - [Ceiling Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CeilingMaker-1.0.1.rbz)
-- [Model Scan](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ModelScan-1.0.0.rbz)
+- [Model Scan](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/ModelScan-1.1.0.rbz)
+=======
+- [Ceiling Maker](https://raw.githubusercontent.com/bowis/sketchup-plugins/main/plugins/CeilingMaker-1.1.0.rbz)
+>>>>>>> origin/main
 
 Download the files, then in SketchUp open **Extensions > Extension Manager > Install Extension** and pick each one.
 If a plugin doesn't load, click the gear in Extension Manager, choose **Approve Unidentified Extensions** and restart SketchUp.
